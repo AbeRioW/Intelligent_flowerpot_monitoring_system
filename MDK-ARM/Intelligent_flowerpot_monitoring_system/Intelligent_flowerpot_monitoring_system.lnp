@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"intelligent_flowerpot_monitoring_system\startup_stm32f103xb.o"
+"intelligent_flowerpot_monitoring_system\main.o"
+"intelligent_flowerpot_monitoring_system\gpio.o"
+"intelligent_flowerpot_monitoring_system\adc.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_it.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_msp.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_gpio_ex.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_adc.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_adc_ex.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_rcc.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_rcc_ex.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_gpio.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_dma.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_cortex.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_pwr.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_flash.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_flash_ex.o"
+"intelligent_flowerpot_monitoring_system\stm32f1xx_hal_exti.o"
+"intelligent_flowerpot_monitoring_system\system_stm32f1xx.o"
+"intelligent_flowerpot_monitoring_system\oled.o"
+--strict --scatter "Intelligent_flowerpot_monitoring_system\Intelligent_flowerpot_monitoring_system.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Intelligent_flowerpot_monitoring_system.map" -o Intelligent_flowerpot_monitoring_system\Intelligent_flowerpot_monitoring_system.axf
